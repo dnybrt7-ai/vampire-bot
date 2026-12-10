@@ -2,8 +2,7 @@
 
 // آیدی عددی کارمندها (بدون کوتیشن، با کاما جدا کن)
 export const STAFF_IDS = [
-  // 111111111,
-  // 222222222,
+  8104311231
 ];
 
 export const FAMILIES = ['Evans', 'Stalker', 'Scott'];
