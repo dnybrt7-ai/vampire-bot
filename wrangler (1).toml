@@ -1,0 +1,8 @@
+name = "vampire-bot"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+# دیتابیس (KV) — بعد از ساخت KV در کلادفلیر، آیدی‌اش را اینجا بگذار
+[[kv_namespaces]]
+binding = "DB"
+id = "PUT_YOUR_KV_NAMESPACE_ID_HERE"
