@@ -34,6 +34,7 @@ export const GROUP_COMMANDS = {
   t1: 't1', t2: 't2', t3: 't3', t4: 't4',
   profile: 'profile', 'پروفایل': 'profile',
   swear: 'swear', 'سوگند': 'swear',
+  blood: 'blood', 'پیشگویی': 'blood',
 };
 
 export const isStaff = (id) => STAFF_IDS.includes(Number(id));
