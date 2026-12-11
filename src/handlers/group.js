@@ -5,6 +5,7 @@ import { send, tg, mention, urlBtn, kb, botInfo, sleep } from '../telegram.js';
 import { getGroup, getUser, listUsers } from '../db.js';
 import { sendProfile } from '../profile.js';
 import { promptActivation } from './activation.js';
+import { onBlood } from './blood.js';
 
 // متن پیام → نام دستور (یا null).  "T1" یا "/T1" یا "/T1@botname"
 export function parseGroupCommand(text, botName) {
@@ -38,6 +39,8 @@ export async function onGroup(env, m) {
       reply_markup: kb([[urlBtn(T.oathBtn, `https://t.me/${me.username}?start=oath`)]]),
     });
   }
+
+  if (cmd === 'blood') return onBlood(env, m, sender);
 
   // هدفِ دستور: اگر ریپلای شده، همان شخص؛ وگرنه خودِ فرستنده
   const replied = m.reply_to_message;
